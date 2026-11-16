@@ -384,7 +384,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <p>&copy; 2024-2026 朱天伟 | Smart Open. Built with care.</p>
-      <p class="footer-meta">Last build: <span id="buildDate">2026-11-09</span></p>
+      <p class="footer-meta">Last build: <span id="buildDate">2026-11-16</span></p>
     </div>
   </footer>
 
@@ -451,8 +451,8 @@
       }).length;
       var pct = Math.round(aiCount / data.weekly.length * 100);
       document.getElementById('insightText').innerHTML =
-        '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>90%</strong>，本周最大黑马是 <strong>storytold/craft-anything</strong>——rea 团队新作「让 Agent 理解任意软件并动手复刻」，上线九天冲到 28.3k stars；<strong>deepseek-ai/dsh-superagent-prototype</strong> 代表大模型厂商亲自下场做超级智能体，<strong>cloudflare/security-audit-skill</strong> 以周增 21.5k 成为涨星王。' +
-        '<br>端侧与垂直场景持续渗透：<strong>Mika</strong> 把 Agent 搬上 Android 手机直接操作应用与网页，<strong>unslop</strong>（反 AI 味设计）、<strong>rea-video</strong>（逆向一切视频）延续「逆向 + 品质」双主线。Skills 生态：<strong>find-skills</strong> 4.3M 断层第一，<strong>heygen-com/hyperframes</strong> 四席瓜分 Top10；<strong>janestreet/agent_skills</strong> 上线一周即上榜，量化大厂进场新信号，<strong>obra/superpowers</strong>（316.3K）稳居集合仓库第一。';
+        '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，本周大厂集体卡位 Agent 基建：<strong>meta/astryx</strong>（全可定制 Agent Ready 设计系统）以周增 13.5k 登顶，<strong>google/elephant-goldfish-model</strong> 把设计评审方法论工具化，<strong>anthropics/skills</strong> 逼近 20 万 star；<strong>backnotprop/plannotator</strong> 开创「Agent 监督工作区」新品类，一键把评审反馈发回 Agent。' +
+        '<br>月榜洗牌：涨星王换人——<strong>cloudflare/security-audit-skill</strong> 本月 +43.5k 碾压全场，<strong>pingdotgg/t3code</strong>（手机遥控编码 Agent）+33.6k、<strong>pbakaus/impeccable</strong> +29.6k、<strong>Nutlope/hallmark</strong> +25.4k，「设计品质 + 安全治理 + 远程指挥」三线并进。Skills 生态：<strong>find-skills</strong> 4.4M 断层第一，<strong>hyperframes-cli</strong> 反超 grill-me 升至第二，HeyGen 四席瓜分 Top10。';
     })();
   </script>
 </body>

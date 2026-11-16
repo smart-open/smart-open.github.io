@@ -1,242 +1,242 @@
 /* ========================================
    Trending Data - update weekly
-   数据调研日期：2026-11-09（本周 11-03 ~ 11-09）
+   数据调研日期：2026-11-16（本周 11-10 ~ 11-16）
    来源：GitHub Trending 周榜/月榜、GitHub Repositories API、skills.sh 排行榜
    ======================================== */
 const TRENDING_DATA = {
-  updated: "2026-11-09",
+  updated: "2026-11-16",
   weekly: [
     {
       rank: 1,
-      name: "storytold/craft-anything",
-      url: "https://github.com/storytold/craft-anything",
-      lang: "Rust",
-      desc: "rea 团队新作：让 Agent 理解任意软件的运作原理并动手复刻，10-31 上线九天冲到 28.3k stars，本周最大黑马",
-      stars: "28.3k"
+      name: "meta/astryx",
+      url: "https://github.com/meta/astryx",
+      lang: "TypeScript",
+      desc: "Meta 开源的全可定制、Agent Ready 设计系统，本周 +13.5k stars 登顶，大厂为 AI 时代重写 UI 基建",
+      stars: "28.9k"
     },
     {
       rank: 2,
-      name: "deepseek-ai/dsh-superagent-prototype",
-      url: "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      lang: "TypeScript",
-      desc: "DeepSeek 官方超级智能体原型（Towards a More Autonomous Agent System），上线一周即 22.5k stars",
-      stars: "22.5k"
+      name: "anthropics/skills",
+      url: "https://github.com/anthropics/skills",
+      lang: "Python",
+      desc: "Anthropic 官方 Agent Skills 公共仓库，周增 6.1k 稳居前列，官方生态持续扩容",
+      stars: "195.4k"
     },
     {
       rank: 3,
-      name: "cloudflare/security-audit-skill",
-      url: "https://github.com/cloudflare/security-audit-skill",
-      lang: "JavaScript",
-      desc: "Cloudflare 官方编码 Agent 安全审计 Skill，本周再增 21.5k stars 成为涨星王，累计破 70k",
-      stars: "70.3k"
+      name: "sherlock-project/sherlock",
+      url: "https://github.com/sherlock-project/sherlock",
+      lang: "Python",
+      desc: "按用户名跨社交网络追踪账号的老牌工具翻红，本周 +10.4k stars，与 Agent 情报收集场景结合成新用法",
+      stars: "112.5k"
     },
     {
       rank: 4,
-      name: "stablyai/orca",
-      url: "https://github.com/stablyai/orca",
+      name: "backnotprop/plannotator",
+      url: "https://github.com/backnotprop/plannotator",
       lang: "TypeScript",
-      desc: "Agent 舰队工作台：用自己的订阅跑任意编码 Agent（Grok Bot / Claude Code 等），本周 +15k stars",
-      stars: "122.3k"
+      desc: "Agent 监督工作区：塑形、决策、规划、批注、评审代码，一键把反馈发回 Agent，人机协作审核层新品类",
+      stars: "11.9k"
     },
     {
       rank: 5,
-      name: "heydamir/unslop",
-      url: "https://github.com/heydamir/unslop",
-      lang: "JavaScript",
-      desc: "Claude Skill：把 AI 味十足的 vibecoded UI 改造成真正有设计感的界面，反「AI 感」美学工具走红",
-      stars: "14.5k"
+      name: "vercel-labs/agent-browser",
+      url: "https://github.com/vercel-labs/agent-browser",
+      lang: "Rust",
+      desc: "给 AI Agent 的浏览器自动化 CLI，Rust 实现，配套 Skill 蝉联 skills.sh Top5，本周 +4.2k stars",
+      stars: "51.6k"
     },
     {
       rank: 6,
-      name: "Graphify-Labs/graphify",
-      url: "https://github.com/Graphify-Labs/graphify",
+      name: "ZhuLinsen/daily_stock_analysis",
+      url: "https://github.com/ZhuLinsen/daily_stock_analysis",
       lang: "Python",
-      desc: "把任意代码库连同文档、SQL schema、配置与 PDF 变成可查询知识图谱，本周 +10k stars",
-      stars: "146.1k"
+      desc: "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行，本周 +4.5k stars",
+      stars: "72.5k"
     },
     {
       rank: 7,
-      name: "zortos293/Lichii",
-      url: "https://github.com/zortos293/Lichii",
-      lang: "C++",
-      desc: "超实验性 Nintendo Switch 2 模拟器，硬件破解与模拟器热潮延续，本周 +8.5k stars",
-      stars: "8.5k"
+      name: "we-promise/sure",
+      url: "https://github.com/we-promise/sure",
+      lang: "Ruby",
+      desc: "「人人共建」的个人理财应用，本周 +4.6k stars，非 AI 工具类项目持续走强",
+      stars: "15.7k"
     },
     {
       rank: 8,
-      name: "wangzan101/Mika",
-      url: "https://github.com/wangzan101/Mika",
-      lang: "Kotlin",
-      desc: "Android 端侧 AI Agent：直接操作手机应用与网页替你完成任务，端侧 Agent 落地样本，本周 +8.2k stars",
-      stars: "8.2k"
+      name: "milind-soni/OpenMausBot",
+      url: "https://github.com/milind-soni/OpenMausBot",
+      lang: "TypeScript",
+      desc: "开源 Grok Bot 替代品：带虚拟机供 Bot 执行任务，开放 Bot 运行时赛道升温，本周 +5.5k stars",
+      stars: "23.4k"
     },
     {
       rank: 9,
-      name: "JuneYaooo/rea-video",
-      url: "https://github.com/JuneYaooo/rea-video",
+      name: "google/elephant-goldfish-model",
+      url: "https://github.com/google/elephant-goldfish-model",
       lang: "Python",
-      desc: "「逆向一切视频」：逐镜头拆解实拍、AI 生成或编码视频的拍摄与复现方法，rea 理念的视频版，本周 +7.0k stars",
-      stars: "7.0k"
+      desc: "Google 开源的 Agent 软件设计与评审插件，官方设计评审方法论工具化，本周 +5.1k stars",
+      stars: "19.8k"
     },
     {
       rank: 10,
-      name: "janestreet/agent_skills",
-      url: "https://github.com/janestreet/agent_skills",
-      lang: "Markdown",
-      desc: "顶级量化机构 Jane Street 官方开源 Agent Skills，11-03 上线即 5.7k stars，传统科技大厂批量进场",
-      stars: "5.7k"
+      name: "google-deepmind/mujoco",
+      url: "https://github.com/google-deepmind/mujoco",
+      lang: "C++",
+      desc: "DeepMind 通用物理仿真器，具身智能与机器人训练基建，本周重回周榜 +1.9k stars",
+      stars: "18.1k"
     }
   ],
   monthly: [
     {
       rank: 1,
-      name: "DietrichGebert/ponytail",
-      url: "https://github.com/DietrichGebert/ponytail",
+      name: "cloudflare/security-audit-skill",
+      url: "https://github.com/cloudflare/security-audit-skill",
       lang: "JavaScript",
-      desc: "让 AI Agent 像房间里最懒的资深工程师一样思考：能不写的代码就不写，累计 189.1k stars，月榜霸主"
+      desc: "Cloudflare 官方编码 Agent 安全审计 Skill：多阶段扫描 + 独立核验的机器可读结论（本月 +43.5k），月榜涨星王"
     },
     {
       rank: 2,
-      name: "debpalash/VoiceStudio",
-      url: "https://github.com/debpalash/VoiceStudio",
-      lang: "Python",
-      desc: "完全本地运行的开源 ElevenLabs 替代：声音克隆、配音与转写，覆盖 646 种语言，累计 108.3k（本月 +50k 级）"
+      name: "pingdotgg/t3code",
+      url: "https://github.com/pingdotgg/t3code",
+      lang: "TypeScript",
+      desc: "Theo 出品：从任何电脑或手机控制 Claude Code / Codex 等编码 Agent，远程指挥入口级产品（本月 +33.6k）"
     },
     {
       rank: 3,
-      name: "affaan-m/ECC",
-      url: "https://github.com/affaan-m/ECC",
-      lang: "JavaScript",
-      desc: "Agent 运行框架的性能优化系统：记忆、安全与研究驱动的开发方式，累计 301.3k（本月 +18k）"
+      name: "pbakaus/impeccable",
+      url: "https://github.com/pbakaus/impeccable",
+      lang: "Rust",
+      desc: "给编码 Agent 的设计词汇表：用 polish/bolder 引导、用 critique/audit 评审，上线即拦截 AI 垃圾设计（本月 +29.6k）"
     },
     {
       rank: 4,
-      name: "paperclipai/paperclip",
-      url: "https://github.com/paperclipai/paperclip",
-      lang: "TypeScript",
-      desc: "开源的工作场景 Agent 管理应用，团队统一调度与监控多个 Agent 的入口级产品，累计 113.2k（本月 +17k）"
+      name: "Nutlope/hallmark",
+      url: "https://github.com/Nutlope/hallmark",
+      lang: "CSS",
+      desc: "反 AI 垃圾设计 Skill，适配 Claude Code / Cursor / Codex，「AI 味」治理成独立赛道（本月 +25.4k）"
     },
     {
       rank: 5,
       name: "heygen-com/hyperframes",
       url: "https://github.com/heygen-com/hyperframes",
       lang: "TypeScript",
-      desc: "写 HTML 直接渲染可播放视频文件，为 AI Agent 工作流优化的视频生成框架，累计 82.9k（本月 +17k）"
+      desc: "写 HTML 直接渲染可播放视频文件，为 AI Agent 工作流优化，累计 84.8k（本月 +20.9k）"
     },
     {
       rank: 6,
-      name: "Panniantong/Agent-Reach",
-      url: "https://github.com/Panniantong/Agent-Reach",
+      name: "sherlock-project/sherlock",
+      url: "https://github.com/sherlock-project/sherlock",
       lang: "Python",
-      desc: "给 Agent 看见整个互联网的眼睛：一条 CLI 查询主流平台、零 API 费用，累计 111.1k（本月 +16k）"
+      desc: "按用户名跨社交网络追踪账号，与 Agent 情报收集场景结合翻红（本月 +18.4k）"
     },
     {
       rank: 7,
-      name: "pbakaus/impeccable",
-      url: "https://github.com/pbakaus/impeccable",
-      lang: "Rust",
-      desc: "让 AI Harness 更懂设计的设计语言规范，把审美标准写成机器可执行的约束，累计 108.3k（本月 +15k）"
+      name: "HKUDS/DeepTutor",
+      url: "https://github.com/HKUDS/DeepTutor",
+      lang: "Python",
+      desc: "HKUDS 出品的终身个性化 AI 导师，教育场景 Agent 化样本（本月 +18.3k）"
     },
     {
       rank: 8,
-      name: "cloudflare/security-audit-skill",
-      url: "https://github.com/cloudflare/security-audit-skill",
-      lang: "JavaScript",
-      desc: "Cloudflare 官方编码 Agent 安全审计 Skill：多阶段扫描 + 机器可读结论，累计破 70k（本月 +21.5k）"
+      name: "thedotmack/claude-mem",
+      url: "https://github.com/thedotmack/claude-mem",
+      lang: "TypeScript",
+      desc: "跨会话持久上下文记忆：压缩本次会话、注入未来会话，兼容 Claude Code/OpenClaw/Codex/Gemini 等（本月 +17k）"
     },
     {
       rank: 9,
-      name: "vectorize-io/hindsight",
-      url: "https://github.com/vectorize-io/hindsight",
+      name: "anthropics/skills",
+      url: "https://github.com/anthropics/skills",
       lang: "Python",
-      desc: "会学习的 Agent 记忆框架，持续保留上下文信息，累计 60.5k（本月 +9k）"
+      desc: "Anthropic 官方 Agent Skills 公共仓库，累计逼近 200k（本月 +14.3k）"
     },
     {
       rank: 10,
-      name: "NVIDIA/OpenShell",
-      url: "https://github.com/NVIDIA/OpenShell",
-      lang: "Rust",
-      desc: "安全私有的自主 Agent 运行时，英伟达下场 Agent 沙箱执行层，累计 21.5k（本月 +5k）"
+      name: "AgriciDaniel/claude-seo",
+      url: "https://github.com/AgriciDaniel/claude-seo",
+      lang: "Python",
+      desc: "Claude Code 通用 SEO Skill：26 子技能 + 19 子 Agent，覆盖技术 SEO、GEO/AEO、Agent Readiness（本月 +10.7k）"
     }
   ],
   skills: [
     {
       rank: 1,
       name: "find-skills",
-      installs: "4.3M",
+      installs: "4.4M",
       source: "vercel-labs/skills",
-      desc: "按任务发现并安装 Agent Skills，生态发现层的基础设施，安装量断层领先（上周 4.1M）"
+      desc: "按任务发现并安装 Agent Skills，生态发现层的基础设施，安装量断层领先（上周 4.3M）"
     },
     {
       rank: 2,
-      name: "grill-me",
-      installs: "1.54M",
-      source: "mattpocock/skills",
-      desc: "用高强度追问打磨计划与设计，动手前先与 Agent 对齐需求，蝉联个人 Skill 榜首"
+      name: "hyperframes-cli",
+      installs: "1.6M",
+      source: "heygen-com/hyperframes",
+      desc: "HeyGen 视频生成框架的 CLI 入口 Skill，反超 grill-me 升至第二"
     },
     {
       rank: 3,
-      name: "hyperframes-cli",
-      installs: "1.52M",
-      source: "heygen-com/hyperframes",
-      desc: "HeyGen 视频生成框架的 CLI 入口 Skill，与主 Skill 差距缩小到 1.6 万安装"
+      name: "grill-me",
+      installs: "1.6M",
+      source: "mattpocock/skills",
+      desc: "用高强度追问打磨计划与设计，动手前先与 Agent 对齐需求"
     },
     {
       rank: 4,
-      name: "agent-browser",
-      installs: "1.48M",
-      source: "vercel-labs/agent-browser",
-      desc: "给 Agent 的浏览器自动化能力，网页操作类任务的基础组件"
-    },
-    {
-      rank: 5,
       name: "hyperframes",
-      installs: "1.48M",
+      installs: "1.5M",
       source: "heygen-com/hyperframes",
       desc: "让 Agent 写 HTML 直接产出可播放视频，AI 视频工作流的 Skill 化封装"
     },
     {
+      rank: 5,
+      name: "agent-browser",
+      installs: "1.5M",
+      source: "vercel-labs/agent-browser",
+      desc: "给 Agent 的浏览器自动化能力，Rust CLI + Skill 双形态，本周同名仓库重返 GitHub 周榜"
+    },
+    {
       rank: 6,
       name: "media-use",
-      installs: "1.39M",
+      installs: "1.5M",
       source: "heygen-com/hyperframes",
       desc: "HeyGen 系媒体资源调用层 Skill，HeyGen 全家桶 Top10 已占四席"
     },
     {
       rank: 7,
       name: "design-mobile-apps",
-      installs: "1.37M",
+      installs: "1.4M",
       source: "designed-by-ai/skills",
-      desc: "移动应用设计 Skill，从上周第 12 冲进 Top7，垂直设计类需求爆发"
+      desc: "移动应用设计 Skill，垂直设计类需求稳居头部"
     },
     {
       rank: 8,
       name: "reddit-automation",
-      installs: "1.34M",
+      installs: "1.4M",
       source: "flowkit-labs/skills",
       desc: "Reddit 内容自动化 Skill，垂直平台运营类 Skill 稳居头部"
     },
     {
       rank: 9,
       name: "grill-with-docs",
-      installs: "1.32M",
+      installs: "1.3M",
       source: "mattpocock/skills",
       desc: "grill-me 的工程增强版：追问同时构建项目共享语言，内联更新术语表与 ADR 文档"
     },
     {
       rank: 10,
       name: "hyperframes-registry",
-      installs: "1.27M",
+      installs: "1.3M",
       source: "heygen-com/hyperframes",
-      desc: "HeyGen 框架注册表 Skill，HeyGen 系第 4 席上榜，视频 Skill 生态成矩阵化打法"
+      desc: "HeyGen 框架注册表 Skill，矩阵化打法持续巩固视频 Skill 生态"
     }
   ],
   skillRepos: [
-    { name: "obra/superpowers", stars: "316.3K+", desc: "Agentic Skills 框架与软件开发方法论，稳居 Skill 集合仓库第一" },
-    { name: "affaan-m/ECC", stars: "301.3K+", desc: "Agent 运行框架性能优化系统，集 Skills、记忆、安全与研究驱动开发于一体" },
-    { name: "anthropics/skills", stars: "193.1K+", desc: "Anthropic 官方 Agent Skills 公共仓库，官方生态持续扩容" },
-    { name: "cloudflare/security-audit-skill", stars: "70.3K+", desc: "Cloudflare 官方安全审计 Skill，累计破 7 万 star，大厂单点爆款标杆" },
-    { name: "vercel-labs/skills", stars: "36.7K+", desc: "开放的 Agent Skills 安装工具（npx skills），生态分发入口" },
-    { name: "janestreet/agent_skills", stars: "5.7K+", desc: "顶级量化机构 Jane Street 官方 Agent Skills，上线一周即入榜单，传统大厂进场新样本" }
+    { name: "anthropics/skills", stars: "195.4K+", desc: "Anthropic 官方 Agent Skills 公共仓库，逼近 20 万 star，官方生态持续扩容" },
+    { name: "addyosmani/agent-skills", stars: "117.9K+", desc: "Chrome 团队 Addy Osmani 的生产级工程 Skill 集，本周重返 GitHub 周榜" },
+    { name: "Leonxlnx/taste-skill", stars: "116.2K+", desc: "给编码 Agent「品味」的技能集：艺术指导 + 参考图 + 浏览器验收，月榜 +19.5k" },
+    { name: "cloudflare/security-audit-skill", stars: "73.2K+", desc: "Cloudflare 官方安全审计 Skill，本月 +43.5k 成涨星王，大厂单点爆款标杆" },
+    { name: "vercel-labs/agent-browser", stars: "51.6K+", desc: "Agent 浏览器自动化的 Rust CLI 实现，Skill 与仓库双榜常青" },
+    { name: "vercel-labs/skills", stars: "36.7K+", desc: "开放的 Agent Skills 安装工具（npx skills），生态分发入口" }
   ]
 };

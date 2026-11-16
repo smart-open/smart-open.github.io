@@ -21,9 +21,9 @@
     var pct = Math.round(aiCount / data.weekly.length * 100);
     insightEl.innerHTML =
       '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，' +
-      '本周最大黑马是 <strong>storytold/craft-anything</strong>：rea 团队新作「让 Agent 理解任意软件并动手复刻」，上线九天冲到 28.3k stars；' +
-      '<strong>deepseek-ai/dsh-superagent-prototype</strong> 代表大模型厂商亲自下场做超级智能体，<strong>cloudflare/security-audit-skill</strong> 周增 21.5k 成涨星王。' +
-      'Skills 生态：<strong>find-skills</strong> 以 4.3M 安装量断层领先，<strong>heygen-com/hyperframes</strong> 四席瓜分 Top10，<strong>janestreet/agent_skills</strong> 上线一周即上榜。';
+      '本周大厂集体卡位 Agent 基建：<strong>meta/astryx</strong>（Agent Ready 设计系统）周增 13.5k 登顶，<strong>google/elephant-goldfish-model</strong> 工具化设计评审方法论，<strong>backnotprop/plannotator</strong> 开创「Agent 监督工作区」新品类。' +
+      '月榜涨星王易主：<strong>cloudflare/security-audit-skill</strong> 本月 +43.5k，<strong>pingdotgg/t3code</strong> 让你用手机遥控编码 Agent。' +
+      'Skills 生态：<strong>find-skills</strong> 4.4M 断层第一，<strong>hyperframes-cli</strong> 反超 grill-me 升至第二，HeyGen 四席瓜分 Top10。';
   }
 
   /* --- Render Top 3 weekly projects --- */
