@@ -21,9 +21,9 @@
     var pct = Math.round(aiCount / data.weekly.length * 100);
     insightEl.innerHTML =
       '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，' +
-      '本周大厂集体卡位 Agent 基建：<strong>meta/astryx</strong>（Agent Ready 设计系统）周增 13.5k 登顶，<strong>google/elephant-goldfish-model</strong> 工具化设计评审方法论，<strong>backnotprop/plannotator</strong> 开创「Agent 监督工作区」新品类。' +
-      '月榜涨星王易主：<strong>cloudflare/security-audit-skill</strong> 本月 +43.5k，<strong>pingdotgg/t3code</strong> 让你用手机遥控编码 Agent。' +
-      'Skills 生态：<strong>find-skills</strong> 4.4M 断层第一，<strong>hyperframes-cli</strong> 反超 grill-me 升至第二，HeyGen 四席瓜分 Top10。';
+      '本周是「官方 Skill 标准化」元年：Google Labs <strong>stitch-skills</strong>、Chrome 团队 <strong>modern-web-guidance-src</strong> 与 <strong>chrome-devtools-mcp</strong> 三大官方入口同期上榜；' +
+      '<strong>plannotator</strong> 蝉联周榜首，垂直 Skill 爆发——<strong>claude-trading-skills</strong>（交易员）、<strong>ffmpeg-skill</strong>（本地剪辑）印证「一个 Skill 一个职业」。' +
+      '月榜：<strong>cloudflare/security-audit-skill</strong> +41.8k 蝉联涨星王；skills.sh 上 <strong>find-skills</strong> 4.4M 断层第一，HeyGen 四席瓜分 Top10。';
   }
 
   /* --- Render Top 3 weekly projects --- */
