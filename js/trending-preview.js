@@ -21,9 +21,9 @@
     var pct = Math.round(aiCount / data.weekly.length * 100);
     insightEl.innerHTML =
       '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，' +
-      '本周是「官方 Skill 标准化」元年：Google Labs <strong>stitch-skills</strong>、Chrome 团队 <strong>modern-web-guidance-src</strong> 与 <strong>chrome-devtools-mcp</strong> 三大官方入口同期上榜；' +
-      '<strong>plannotator</strong> 蝉联周榜首，垂直 Skill 爆发——<strong>claude-trading-skills</strong>（交易员）、<strong>ffmpeg-skill</strong>（本地剪辑）印证「一个 Skill 一个职业」。' +
-      '月榜：<strong>cloudflare/security-audit-skill</strong> +41.8k 蝉联涨星王；skills.sh 上 <strong>find-skills</strong> 4.4M 断层第一，HeyGen 四席瓜分 Top10。';
+      '本周主角是「个人 Agent 走进真实生活」：n8n 官方 <strong>nod</strong>（自带电脑、上真实网站办事）周增 4.9k 成涨星王，' +
+      '<strong>obsidianmd/obsidian-skills</strong> 把笔记生态 Agent 化，<strong>plannotator</strong> 三连周榜首。' +
+      '月榜：<strong>t3code</strong> +52.6k 登顶涨星王，<strong>anthropics/skills</strong> 突破 20 万 star；skills.sh 上 <strong>find-skills</strong> 4.6M 断层第一，<strong>agent-browser</strong> 升至第二。';
   }
 
   /* --- Render Top 3 weekly projects --- */
