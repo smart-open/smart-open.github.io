@@ -21,9 +21,9 @@
     var pct = Math.round(aiCount / data.weekly.length * 100);
     insightEl.innerHTML =
       '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，' +
-      '本周主角是「个人 Agent 走进真实生活」：n8n 官方 <strong>nod</strong>（自带电脑、上真实网站办事）周增 4.9k 成涨星王，' +
-      '<strong>obsidianmd/obsidian-skills</strong> 把笔记生态 Agent 化，<strong>plannotator</strong> 三连周榜首。' +
-      '月榜：<strong>t3code</strong> +52.6k 登顶涨星王，<strong>anthropics/skills</strong> 突破 20 万 star；skills.sh 上 <strong>find-skills</strong> 4.6M 断层第一，<strong>agent-browser</strong> 升至第二。';
+      '本周主线是「为 Agent 补齐基础设施」：<strong>stablyai/orca</strong>（Bot 舰队指挥台）周增 14.5k 登顶涨星王，' +
+      '<strong>thesysdev/openui</strong> 立起生成式 UI 开放标准，Anthropic 官方 <strong>formal-math</strong> 用 Lean 给 AI 证明上机器核验锁；' +
+      '<strong>autoclip</strong>（开源 OpusClip 替代）与 <strong>Claude-BugHunter</strong> 双双冲榜。skills.sh 上 <strong>find-skills</strong> 4.7M 断层第一，<strong>obra/superpowers</strong> 破 33 万 star。';
   }
 
   /* --- Render Top 3 weekly projects --- */
