@@ -21,9 +21,9 @@
     var pct = Math.round(aiCount / data.weekly.length * 100);
     insightEl.innerHTML =
       '<strong>本周观察</strong>：GitHub Trending 中 AI/Agent 相关项目占比约 <strong>' + pct + '%</strong>，' +
-      '本周主线是「为 Agent 补齐基础设施」：<strong>stablyai/orca</strong>（Bot 舰队指挥台）周增 14.5k 登顶涨星王，' +
-      '<strong>thesysdev/openui</strong> 立起生成式 UI 开放标准，Anthropic 官方 <strong>formal-math</strong> 用 Lean 给 AI 证明上机器核验锁；' +
-      '<strong>autoclip</strong>（开源 OpusClip 替代）与 <strong>Claude-BugHunter</strong> 双双冲榜。skills.sh 上 <strong>find-skills</strong> 4.7M 断层第一，<strong>obra/superpowers</strong> 破 33 万 star。';
+      '本周主线是给 Agent 补齐上下文与记忆：<strong>context-mode</strong> 上下文瘦身 99% 登顶周榜，<strong>hindsight</strong> 让 Agent 记忆会学习，' +
+      '<strong>stablyai/orca</strong> 周增 19.9k 居周榜涨星王、月增 60.4k 同步拿下月榜涨星王；红队安全 Agent 集体爆发，<strong>Decepticon</strong> 周榜第二，' +
+      '月榜 <strong>ARTEX</strong> +39.1k 登顶、<strong>Claude-BugHunter</strong> 再增 33.1k。skills.sh 上 <strong>find-skills</strong> 4.8M 断层第一，<strong>obra/superpowers</strong> 升至 338.7K。';
   }
 
   /* --- Render Top 3 weekly projects --- */
